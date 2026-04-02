@@ -1,0 +1,185 @@
+/* --- SECCION CONTACTO --- */
+
+.main_contacto {
+    background-image: url("../img/fondowhite.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    display: flex;
+    padding: 5% 10%;
+}
+
+.contacto_container {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+
+.contacto_container h2 {
+    font-size: clamp(2rem,3vw,3rem);
+    font-family: "Playfair Display";
+    font-weight: 800;
+    letter-spacing: 0.05rem;
+    margin-bottom: 2rem;
+    color: var(--Dorado-principal);
+    margin-top: 4rem;
+}
+
+.contacto_container p {
+    width: 100%;
+    letter-spacing: 0.03rem;
+    font-family: "Lato";
+    font-size: clamp(1.1rem,1.5vw,1.2rem);
+    line-height: 2rem;
+    margin-bottom: 2rem;
+    padding: 0 10rem;
+    color: var(--bg-color);
+}
+
+.contacto_container a{
+    text-decoration: none;
+    color: var(--boton-color);
+    font-size: clamp(1rem,2vw,1.2rem);
+    font-weight: bold;
+    border: 1px solid #000;
+    border-radius: 1rem;
+    width: fit-content;
+    padding: 1rem 6rem;
+    margin: 0 auto;
+    font-family: "Lato";
+    margin-bottom: 1rem;
+    transition: transform .2s ease-in-out, box-shadow .2s ease-in-out;
+}
+
+.contacto_container a:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.45), 
+    0 4px 6px -2px rgba(0, 0, 0, 0.45);
+}
+
+/*  CONTACTO QUERIES  */
+
+@media screen and (max-width:872px) {
+    .contacto_container p {
+    padding: 0 .5rem;
+    }
+}
+
+/* --- SECCION NOSOTROS --- */
+
+.iglesiallena {
+    background-image: linear-gradient(rgba(0,0,0,0.65),rgba(0,0,0,0.65)), url("../img/iglesiallena.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 9rem 3rem;
+}
+
+.main_hero_nosotros {
+    background-image: linear-gradient(rgba(0,0,0,0.65),rgba(0,0,0,0.65)), url("../img/iglesiavacia.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 9rem 3rem;
+}
+
+.section_hero_nosotros h2 {
+    font-family: "Staatliches", sans-serif;
+    font-weight: 900;
+    font-size: clamp(2rem,3vw,3.2rem);
+    font-family: "Playfair Display";
+    color: var(--Dorado-principal);
+    margin-top: 3rem;
+    margin-bottom: 1rem;
+}
+
+.section_hero_nosotros p {
+    width: 70%;
+    color: var(--gray-color);
+    letter-spacing: 0.03rem;
+    font-family: "Lato";
+    font-size: clamp(1.1rem,1.5vw,1.2rem);
+    line-height: 2rem;
+}
+
+.main_nosotros {
+    padding: 2% 10% 5% 10%;
+    background-image: url("../img/fondowhite.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+}
+
+.container_info_nosotros {
+    width: 100%;
+    max-width: 900px;
+    margin: auto;
+}
+
+.container_info_nosotros h2{
+    margin-top: 3rem;
+    color: var(--Dorado-principal);
+    font-size: clamp(1.5rem,3vw,2rem);
+    font-family: "Playfair Display";
+    font-weight: 800;
+    letter-spacing: 0.05rem;
+    margin-bottom: 1.5rem;
+}
+
+.container_info_nosotros p {
+    width: 100%;
+    color: var(--menu-color);
+    letter-spacing: 0.03rem;
+    font-family: "Lato";
+    font-size: clamp(1.1rem,1.5vw,1.2rem);
+    line-height: 2rem;
+}
+
+.container_info_nosotros span {
+    color: var(--boton-color);
+    font-weight: 600;
+}
+.pastores_info_img {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.pastores_info_img h2 {
+    margin-top: -1rem;
+}
+.pastore_info {
+    text-align: center;
+}
+.nosotros_img {
+    display: flex;
+    justify-content: center;
+    gap: 4rem;
+}
+
+
+.nosotros_img img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    margin: 1.5rem 0 3rem 0;
+}
+
+@media screen and (max-width:762px) {
+    .nosotros_img {
+        gap: 1.5rem;
+    }
+    .main_hero_nosotros {
+        padding: 3rem;
+    }
+    .section_hero_nosotros {
+        text-align: center;
+    }
+    .section_hero_nosotros p {
+        width: 100%;
+    }
+}
+
